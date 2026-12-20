@@ -23,6 +23,8 @@ Online-Voting-System/
 - Admin PIN: `1234`
 - Admin can reset all votes using the reset option.
 
+## 
+
 ## Important Note
 This project is developed for educational and demonstration purposes only.
 Voting information is stored in the browser's LocalStorage. It is not a secure production election system because it does not use a server-side database or secure authentication.
