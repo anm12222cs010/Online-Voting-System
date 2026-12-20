@@ -29,3 +29,5 @@ Online-Voting-System/
 This project is developed for educational and demonstration purposes only.
 Voting information is stored in the browser's LocalStorage. It is not a secure production election system because it does not use a server-side database or secure authentication.
 
+## API used
+Online Voting System 
