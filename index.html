@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Voting System</title>
+<meta name="claude:search" content="An online voting system where a voter enters a name and voter ID, picks one candidate, and sees live results with bars and percentages. Each voter ID can vote once. Includes a PIN-protected admin reset. Works like a simple election ballot demo.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Student Council Election</h1>
+  <p class="sub">One voter ID, one vote. Pick your candidate and cast your ballot.</p>
+
+  <section class="panel" aria-labelledby="ballot-h">
+    <h2 id="ballot-h">Cast your vote</h2>
+    <div class="row">
+      <div><label for="vname">Full name</label><input id="vname" autocomplete="off" placeholder="e.g. Arun Kumar"></div>
+      <div><label for="vid">Voter ID</label><input id="vid" autocomplete="off" placeholder="e.g. VOT1234"></div>
+    </div>
+    <div class="cands" id="cands" role="radiogroup" aria-label="Candidates"></div>
+    <button id="castBtn">Submit vote</button>
+    <div class="msg" id="msg" role="status"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="res-h">
+    <h2 id="res-h">Live results</h2>
+    <div id="results"></div>
+    <div class="total" id="total"></div>
+  </section>
+
+  <section class="panel" aria-labelledby="adm-h">
+    <h2 id="adm-h">Admin</h2>
+    <div class="admin">
+      <div><label for="pin">Admin PIN</label><input id="pin" type="password" placeholder="Enter PIN"></div>
+      <button class="ghost" id="resetBtn">Reset all votes</button>
+    </div>
+    <p class="note">Demo PIN: 1234. Votes are saved in this browser only, so this is a demo ballot box, not a secure election.</p>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
